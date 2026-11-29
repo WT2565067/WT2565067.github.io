@@ -333,6 +333,44 @@ You've already learned the word index for the position of an element in a list. 
 
 
 
+<details>
+  <summary>Software Library</summary>
+
+A software library is a collection of procedures that can be used in programs.
+</details>
+
+<details>
+  <summary>APIs</summary>
+
+An application program interface (API) documents what a programmer needs to know about using a library: it's a description of each procedure's purpose, inputs, and outputs (but not its algorithms).
+
+A common kind of API is a **web API**, where the library exists on someone else's computer. For example, the Google Maps API describes how to embed a Google Map on your own website.
+
+A web API is just a call to a procedure on another machine. For example, these are three different notations for the same procedure call, which looks up the number of searches for "BJC" in the US:
+
+`https://trends.google.com/trends/explore?q=BJC&geo=US`
+
+`EXPLORE (q = BJC, geo = US)`
+
+<img src="https://bjc.techlit.org/bjc-r/img/6-computers/explore-api-example.png">
+
+The only difference is that the URL shows where on the Internet to find the procedure.
+</details>
+
+<details>
+  <summary>Creative Commons</summary>
+
+Creative Commons is a specific family of copyright licenses that allow others to use, share, maybe sell, and maybe revise your work.
+
+Ideas similar to Creative Commons are used for particular kinds of material:
+
+- **Free software** means software that anyone can copy, use, modify, and redistribute, including commercially, provided that any modifications must be under the same license.
+  - *Doesn't the "provided that" make it unfree?* The reason for that restriction is to prevent other people from turning a modified version of the software into non-free software with restrictive licensing. That's the only thing you're not allowed to do: make it unfree.
+- **Open source software** is a more general term that means that you make the program's source (human-readable) code available to anyone. You may still restrict how people can use the program.
+  - *What's the point of making it available if people aren't allowed to use it?* One reason is for security software, so that people can check that the software isn't leaking your password or other data, and will therefore trust you. (One reason many people don't trust computerized voting machines is that their manufacturers keep their code secret.) Another reason for open source is that you're hoping other people will contribute improvements to your proprietary software.
+- **Open access** scholarly research reports are available for free download, rather than requiring the permission of a journal publisher.
+</details>
+
 ## Important Blocks
 <details>
   <summary>Broadcast</summary>
@@ -384,6 +422,158 @@ The script<img width="299" height="89" alt="example-repeat-until" src="https://g
 The reason for the () or box after MouseY is that MouseY() is a procedure call even though it doesn't take any inputs.
 Remember, you don't need to learn to write the made-up language used on the AP exam. You just have to be able to read and answer questions about it.
 
+
+### Unit 2: Abstraction
+
+#### Lab 1: Games
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/set-secret-number-to-7.png"> would be written as `secretNumber ← 7` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/secret-number-assignment-blocktran.png">.
+
+The code <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/chicken-script.png"> would be written as
+
+```
+DISPLAY("Why did the chicken cross the road?")
+userResponse ← INPUT()
+```
+
+or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/chicken-script-blocktran.png">.
+
+Notice that the procedure `INPUT()` accepts the value from the user and returns that input value, which is then assigned to the variable `userResponse` with the `←` syntax. In Snap!, this is just like how answer accepts a value from the user and reports it, and that report is what the computer sets the variable user response to.
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/change-score-by-1.png"> (which means <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/set-score-to-score-plus-one.png">) would be written as `score ← score + 1` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/score-increment-blocktran.png">.
+
+The list expression <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/item-2-of-costumes.png"> would be written as `costumes[2]` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/accessing-blocktran.png">. All three versions of this code would report/return the penguin costume (if only the AP language had costumes as a data type):
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/item-2-of-costumes-reporting-penguin.png">
+
+The expression <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/example-length.png"> would be written as `LENGTH(wordsList)` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/length-blocktran.png">.
+
+#### Lab 2: Making Lists
+
+The list expression <img src="https://bjc.techlit.org/bjc-r/img/1-introduction/list-from-who.png"> would be written as `[Señora, Ms. C, my cat, Hannah, Jake]`. The items are positioned in the list in the order they appear in the text: "Señora" has index 1, "Ms. C" has index 2, and so on.
+
+The assignment instruction <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/example-blank-list-assignment.png"> would be written as `shoppingList ← []` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/shoppinglist-empty-list-assignment-blocktran.png">.
+
+The assignment instruction <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/example-list-assignment.png"> would be written as `shoppingList ← [apples, bread, carrots, rice, pasta]` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/shoppinglist-full-list-assignment-blocktran.png">. (In this app, you'll want the shopping list to begin empty, and then the user will add or insert additional grocery items one at a time.)
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/insert-tomatoes-at-2-of-shopping-list.png"> would be written as `INSERT(shoppingList, 2, "tomatoes")` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/insert-blocktran.png">.
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/add-tomatoes-to-shopping-list.png"> would be written as `APPEND(shoppingList, "tomatoes")` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/add-blocktran.png">.
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/delete-item-2-of-shopping-list.png"> would be written as `REMOVE(shoppingList, 2)` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/remove-blocktran.png">.
+
+The items in a list are *values*, so **you can use item of anywhere you can use any other expression**. For example:
+
+You can assign a list item to a variable. On the exam...
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/assigning-element-to-variable.png"> would be written as `myFavoriteFood ← shoppingList[3]` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/assigning-element-to-variable-blocktran.png">
+
+You can assign *any* value to a list item (a number, a string, a sprite, a costume, a script, another list, etc.). On the exam...
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/assigning-variable-to-element.png"> would be written as `shoppingList[2] ← yourFavoriteFood` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/assigning-variable-to-element-blocktran.png">.
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/assigning-element-to-element.png"> would be written as `shoppingList[1] ← shoppingList[3]` or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/assigning-element-to-element-blocktran.png">.
+
+When you run this script in Snap!, the second line of code assigns to shopping list 2 the value of shopping list (that is, the same list, not a copy). So, the third line of code modifies *both* variables:
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/example-list-by-reference.png"> <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/example-list-by-reference-stage.png">
+
+However on the exam, the statement `shoppingList2 ← shoppingList` makes a *copy* of the list. So modifying one of them *does not* modify the other.
+
+The rules for how to use lists and how they behave differ depending on the programming language you are using.
+
+The procedure `goto()` isn't built in to the AP's language so it is written in lower case like other programmer-defined procedures.
+
+The script <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/example-for-each-point.png"> would be written as
+
+```
+FOR EACH point IN myDrawing
+{
+    goto(point)
+}
+```
+
+or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/for-each-blocktran.png">.
+
+#### Lab 3: Making Decisions
+
+You may see these five relational operators: `=, >, <, ≥, ≤` as well as a sixth: `≠`, which means "not-equal" and reports false if the two inputs are equal and otherwise reports true (if they are not equal). When you write the <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/not-equal.png"> block, it will work like this:
+
+<img src="https://bjc.techlit.org/bjc-r/img/2-complexity/not-equal-reporting-true.png"> <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/not-equal-reporting-false.png">
+
+These six relational operators all report a Boolean value (true or false).
+
+The <img src="https://bjc.techlit.org/bjc-r/img/blocks/and-full-size.png">, <img src="https://bjc.techlit.org/bjc-r/img/blocks/or.png">, and <img src="https://bjc.techlit.org/bjc-r/img/blocks/not.png"> blocks will appear as `AND`, `OR`, and `NOT` and will work exactly the same way as they do in Snap!.
+
+#### Lab 4: Making Computers Do Math
+
+Different programming languages have different ways of handling negative inputs to the mod function. So you won't see any negative numbers used with mod on the exam.
+
+**The mod operator:** The expression <img src="https://bjc.techlit.org/bjc-r/img/1-introduction/17-mod-5.png"> would be written as `17 MOD 5` on the exam. If you see an expression with variables as input to mod, such as `a MOD b`, you can assume that a is zero or positive, and b is strictly positive (because you can't divide by 0).
+
+On the exam, you may see these four arithmetic operators: `+`, `-`, `*`, `/` (plus, minus, times, divide) as well as `MOD`. Arithmetic operators are part of most programming languages. (Most text languages use `*` rather than `×` for multiplication because `×` isn't on most keyboards, and because it looks too much like the letter x.)
+
+**Order of operations:** In a block language, the nesting of blocks determines the order of operations. For example, in <img src="https://bjc.techlit.org/bjc-r/img/6-computers/3-times(5+4).png"> you can *see* that the + block is an input to the × block, so the expression means 3×(5+4). Similarly, <img src="https://bjc.techlit.org/bjc-r/img/6-computers/(3-times-5)+4.png"> means (3×5)+4. In Snap!, it's as if there are parentheses around *every* operation. But in text languages, you can write `3 * 4 + 5` without parentheses, so they need the rules you learn in math class (multiplication before addition, and so on). The mod operator is like multiplication and division; it happens *before* addition and subtraction. So for example, `7 + 5 MOD 2 - 6` means `7 + 1 - 6`, which is, of course, 2.
+
+The procedures `move()` and `turn_clockwise()` aren't built in to the AP's language so they are written in lower case like other programmer-defined procedures.
+
+The conditional expression <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/if-example-preview-fractal-art.png"> would be written as
+
+```
+IF(size > 15)
+{
+    REPEAT 4 TIMES
+    {
+        move(size)
+        turn_clockwise(90)
+    }
+}
+```
+
+or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/if-blocktran.png">
+
+As in Snap!, if the condition (size) > 15 is true, the code inside the if statement runs; if the condition is false, the code does not run.
+
+You saw the procedure definition for a command in Unit 1 Lab 3 Page 4: Modify Your Pinwheel.
+
+The definition for a reporter looks much like the definition for a command except that it includes a `RETURN` (like report). For example, this definition
+
+<img src="https://bjc.techlit.org/bjc-r/img/3-lists/square-roots-definition.png">
+
+would be written as
+
+```
+PROCEDURE squareRoots(number)
+{
+    positiveRoot ← sqrt(number)
+    RETURN([positiveRoot, -1 * positiveRoot])
+}
+```
+
+or <img src="https://bjc.techlit.org/bjc-r/img/3-lists/square-roots-definition-blocktran.png">
+
+In many languages (including Snap!) variables must be *declared* in some way (in Snap!, you can click the "Make a variable" button or use the script variables block). But the AP's language doesn't include variable declarations, so you won't see them on the exam.
+
+As with report in Snap!, when a `RETURN` statement is executed, the flow of control returns to the place in your code where the procedure was called, and the procedure returns the value of the expression inside the `RETURN` command or report block.
+
+Also, the procedure `sqrt` isn't built in to the AP's language so it is written in lower case like other programmer-defined procedures.
+
+The conditional expression <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/ge-ifelse-no-hat.png"> would be written as
+
+```
+IF(a > b)
+{
+    RETURN(true)
+}
+ELSE
+{
+    RETURN(a = b)
+}
+```
+
+or <img src="https://bjc.techlit.org/bjc-r/img/2-complexity/if-else-blocktran.png">
+
+As in Snap!, if the condition `a > b` is true, the code in first block of statements runs; if it is false, the code in second block of statements runs.
 
 ## Markdown Style Guide for Coding Notebooks
 
