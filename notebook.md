@@ -235,7 +235,7 @@ An expression is a either a constant value (such as "4" or "winter") or a call t
   A predicate is a hexagon-shaped reporter that asks a true/false question such as these examples: <img width="201" height="44" alt="image" src="https://github.com/user-attachments/assets/a0b996a5-51b7-423c-a5a7-b0db236c8c2d" /> <img width="201" height="44" alt="image" src="https://github.com/user-attachments/assets/809e80ce-0740-448c-aa35-1be3d6e52d4f" /> 
 Predicates report a Boolean value (either <img width="104" height="29" alt="false" src="https://github.com/user-attachments/assets/289606db-1fee-4d33-97b7-97807e1d1375" /> or
  <img width="104" height="29" alt="true" src="https://github.com/user-attachments/assets/f96027c1-10df-45eb-a4e0-e0fc021bff7c" />
-).</details>
+). </details>
 
 <details>
   <summary>Conditionals summary>
@@ -290,7 +290,7 @@ A table is a two-dimensional data structure with rows and columns. If you've use
 </details>
 
 <details>
-  <summary>Consumption Of Functions.<summary>
+  <summary>Consumption Of Functions<summary>
 Using the result from item as the input to date or time is called consumption of functions. 
 </details>
 
