@@ -230,30 +230,31 @@ An expression is a either a constant value (such as "4" or "winter") or a call t
    An element is another name for an item in a list. (If the same value is in the list twice, that counts as two different elements.) Each element has a unique index (position) in the list.
 </details>
 
-</details>
+<details>
 <summary>Predicate and Boolean value</summary>
   A predicate is a hexagon-shaped reporter that asks a true/false question such as these examples: <img width="201" height="44" alt="image" src="https://github.com/user-attachments/assets/a0b996a5-51b7-423c-a5a7-b0db236c8c2d" /> <img width="201" height="44" alt="image" src="https://github.com/user-attachments/assets/809e80ce-0740-448c-aa35-1be3d6e52d4f" /> 
 Predicates report a Boolean value (either <img width="104" height="29" alt="false" src="https://github.com/user-attachments/assets/289606db-1fee-4d33-97b7-97807e1d1375" /> or
  <img width="104" height="29" alt="true" src="https://github.com/user-attachments/assets/f96027c1-10df-45eb-a4e0-e0fc021bff7c" />
-). </details>
+).
+</details>
 
 <details>
-  <summary>Conditionals summary>
+  <summary>Conditionals</summary>
     The if and if-else blocks are called conditionals because they control the code based on a true-or-false condition. 
 </details>
 
 <details>
-  <summary> Global Variable summary>
+  <summary>Global Variable</summary>
     A global variable is a variable that is usable by all scripts in the program.
 </details>
 
 <details>
-  <summary> Initializing  summary>
+  <summary>Initializing</summary>
  Setting the starting value of a variable is known as initializing the variable. .
 </details>
 
 <details>
-  <summary> Index <summary>
+  <summary>Index</summary>
 The position number is called the index of the item in the list.
 <img width="506" height="40" alt="item-2-of-list-reporting" src="https://github.com/user-attachments/assets/5c35fc33-d2e9-4cdc-83f3-e19a9b7cbbd6" />
 In this list, 1 is the index of the item "apple," 2 is the index of the item "cantaloupe," and so on.
@@ -261,19 +262,19 @@ In Snap! and on the AP exam, the index is always a whole number (1, 2, 3, 4, etc
 </details>
 
 <details>
-  <summary> Sublist<summary>
+  <summary>Sublist</summary>
 A sublist is a list used as an item of another list.
 (The word sublist is also used to refer to some subset of a list.)
 </details>
 
 <details>
-  <summary> Data Types <summary>
+  <summary>Data Types</summary>
 A data type is what kind of data something is (number, text string, list, etc.). For example, number is the data type for the first input to <img width="147" height="27" alt="item" src="https://github.com/user-attachments/assets/d015f623-7866-468a-a7ce-c240887fa074" /> and list is the the data type for its second input.
 Each programming language provides some primitive data types (data types that are built-in). For example, Snap! provides numbers, text (words and sentences), Booleans (true or false), lists, and some you haven't yet used as data (such as sprites and costumes). This menu shows all of Snap!'s primitive types.
 </details>
 
 <details>
-  <summary> Abstract Data Types<summary>
+  <summary>Abstract Data Types</summary>
 The word "abstract" in computer science means making something easier to understand, not harder! ADTs help you create cleaner, more readable code.
 An abstract data type (ADT) is a custom data type that's meaningful to your program. It's not built into the language; you develop it as you code. This is an abstraction because it hides the details inside the constructor and selectors so that programmers working with crossing record think about timestamps and events, not list indices.
 The <img width="330" height="18" alt="crossing_record" src="https://github.com/user-attachments/assets/819f9d77-6637-4571-981a-f89d2127e113" /> block is the constructor; it constructs one example of the data structure. By naming the pieces of the structure, the constructor ensures you build the structure consistently every time.
@@ -285,39 +286,39 @@ Data abstraction is the creation and use of abstract data types in a program.
 </details>
 
 <details>
-  <summary>Table<summary>
+  <summary>Table</summary>
 A table is a two-dimensional data structure with rows and columns. If you've used a spreadsheet program, what it displays is a table. In Snap!, a table is implemented as a list of lists, in which each sublist is one row of the table.
 </details>
 
 <details>
-  <summary>Consumption Of Functions<summary>
+  <summary>Consumption Of Functions</summary>
 Using the result from item as the input to date or time is called consumption of functions. 
 </details>
 
 <details>
-  <summary> Traversing a List<summary>
+  <summary>Traversing a List</summary>
 Traversing a list means looking at each item of the list. For each is iterative. That is, it’s repetitive, like for, which can also traverse a list. But unlike for, for each traverses the list without using index numbers. 
 </details>
 
 <details>
-  <summary>Domain and Range<summary>
+  <summary>Domain and Range</summary>
 The input type (often called domain by programmers) of a function is the type of data that it accepts as input.
 The output type (often called range) of a function is the type of data that it reports as output.
 </details>
 
 <details>
-  <summary>: Sequencing, Selection, Iteration<summary>
+  <summary>Sequencing, Selection, Iteration</summary>
 Selection means deciding (selecting) which part of an algorithm to run based on whether a condition is true or false.
 Every algorithm can be constructed using sequencing (following steps in order), selection (deciding), and iteration (repeating)
 </details>
 
 <details>
-  <summary> Nested Conditional Statement <summary>
+  <summary>Nested Conditional Statement</summary>
 A nested conditional statement is an if or if else statement inside another if else statement.
 </details>
 
 <details>
-  <summary>  String and Index  <summary>
+  <summary>String and Index</summary>
 A string is an ordered sequence of characters.
 You've already learned the word index for the position of an element in a list. The same word is used for the position of a character in a string (for example, a letter in a word). So the first input to letter is the index.
 </details>
